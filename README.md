@@ -6,7 +6,7 @@ Unofficial browser extension for restoring XSLT compatibility with DPtech networ
 
 **[下载预编译扩展](https://github.com/Sky-XiaoZhu/XSLT_Revive_For_DPtech/releases)** · [反馈问题](https://github.com/Sky-XiaoZhu/XSLT_Revive_For_DPtech/issues)
 
-兼容型号：**迪普 FW1000-TM-X**
+已测试型号：**迪普 FW1000-TM-X**
 
 ## 安装到 Edge
 
