@@ -1,0 +1,9 @@
+[
+  {
+    "origin": "https://dptech.example.invalid:8443",
+    "stylesheetRoots": ["/xsl/", "/xctrl/"],
+    "main": "/xsl/frame/frame.xsl",
+    "result": "/xsl/result_page.xsl",
+    "console": "/html/console.html"
+  }
+]

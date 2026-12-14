@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "迪普 XSLT 兼容助手",
+  "version": "0.3.10",
+  "description": "在本地转换迪普管理页面及其子框架的 XML。非官方扩展。",
+  "content_scripts": [{
+    "all_frames": true,
+    "world": "MAIN",
+    "run_at": "document_start",
+    "js": ["dptech.js"]
+  }]
+}
