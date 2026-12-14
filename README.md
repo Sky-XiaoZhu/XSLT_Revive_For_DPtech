@@ -6,6 +6,8 @@ Unofficial browser extension for restoring XSLT compatibility with DPtech networ
 
 **[下载预编译扩展](https://github.com/Sky-XiaoZhu/XSLT_Revive_For_DPtech/releases)** · [反馈问题](https://github.com/Sky-XiaoZhu/XSLT_Revive_For_DPtech/issues)
 
+兼容型号：**迪普 FW1000-TM-X**
+
 ## 安装到 Edge
 
 1. 从 Release 的 **Assets** 下载 `DPtech-XSLT-v0.3.10.zip`，解压到固定目录。无需安装 Node.js。GitHub 自动生成的 `Source code` 是源码，需要构建。
@@ -27,8 +29,6 @@ Unofficial browser extension for restoring XSLT compatibility with DPtech networ
 - 在本地转换 XML，按原顺序执行页面脚本。加载时遮住原始 XML，转换超过 160 毫秒显示转圈。
 - 并行加载同源子模板，预加载静态脚本，防止部分旧版菜单在转换期间反复刷新。
 - 兼容部分旧脚本对元素 ID 的直接引用和 `CollectGarbage()` 调用。
-
-当前为预发布版。已在 Edge 上进行过菜单打开测试，未验证所有固件和配置提交操作。VLAN、策略路由等页面的脚本兼容修复仍需实机复测。应用、安全策略和会话数限制等页面曾出现加载较慢的情况。
 
 | 现象 | 建议 |
 | --- | --- |
